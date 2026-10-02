@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+
+.vscode/
+.idea/
+
+*.log
+*.tmp
+*.temp
+
+generate_password.php
+
+.DS_Store
+Thumbs.db
